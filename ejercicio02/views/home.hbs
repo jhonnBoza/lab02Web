@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{title}}</title>
+</head>
+<body>
+    <h1>{{welcomeMessage}}</h1>
+    <p>Hoy es {{day}}</p>
+
+    <h2>Lista de estudiantes</h2>
+    <ul>
+        {{#each students}}
+            <li>{{this}}</li>
+        {{/each}}
+    </ul>
+
+    <p>
+        <a href="/about">Información de la clase</a>
+        ·
+        <a href="/students">Tabla de estudiantes y notas</a>
+    </p>
+</body>
+</html>

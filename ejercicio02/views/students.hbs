@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{title}}</title>
+    <style>
+        table { border-collapse: collapse; margin-top: 1rem; }
+        th, td { border: 1px solid #333; padding: 0.5rem 1rem; text-align: left; }
+        th { background: #eee; }
+        .destacado { background-color: #c8f7c5; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Notas de estudiantes</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Nota</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each estudiantes}}
+            <tr{{#if destacado}} class="destacado"{{/if}}>
+                <td>{{nombre}}</td>
+                <td>{{nota}}</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</body>
+</html>
